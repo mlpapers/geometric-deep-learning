@@ -1,5 +1,7 @@
 # Geometric Deep Learning
 
+Rotating an object should preserve its class, while a predicted direction should rotate with it. These two targets illustrate how the geometry of the input and the required behavior of the output guide architecture choices.
+
 | Design choice | Alternatives covered below |
 |---|---|
 | Input domain | Sets, graphs, point clouds, surfaces, spheres |
